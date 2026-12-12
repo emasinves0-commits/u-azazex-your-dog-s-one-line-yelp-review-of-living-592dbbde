@@ -1,7 +1,7 @@
 import { writeFileSync, mkdirSync } from "node:fs";
 
 const ENTRY =
-  "★★★★☆ He talks and laughs with tiny people trapped in his glowing rectangle. I bark every day to free them. He never thanks me. He does save me the pizza crust, so I am keeping him.";
+  "★★★★☆ She apologizes to the coffee table every time she stubs her toe on it. The table always wins. But she lets me sleep on the small of her back, rising and falling, until my hips lock. I stay.";
 
 const chars = [...ENTRY].length;
 if (chars < 1 || chars > 199) {
