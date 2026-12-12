@@ -8,7 +8,7 @@ Entry for the [Your Dog's One-Line Yelp Review of Living With You](https://make.
 
 ## Entry
 
-> ★★★★☆ He talks and laughs with tiny people trapped in his glowing rectangle. I bark every day to free them. He never thanks me. He does save me the pizza crust, so I am keeping him.
+> ★★★★☆ She apologizes to the coffee table every time she stubs her toe on it. The table always wins. But she lets me sleep on the small of her back, rising and falling, until my hips lock. I stay.
 
 ## How it works
 
@@ -16,4 +16,4 @@ Entry for the [Your Dog's One-Line Yelp Review of Living With You](https://make.
 
 ## Why this one
 
-The review is pinned to one household habit — nightly video calls the dog reads as tiny people trapped in a glowing rectangle — and the dog's reasoning stays animal to the end: it barks to free them, notes the ingratitude, and still keeps the owner for the saved pizza crust. The joke lands in the first sentence rather than a final clause, the star rating carries the Yelp shape without crowding the line, and the fresh observation avoids the stock kibble and walk-pun angles the judge is briefed to penalize.
+The review is pinned to one household only this dog could know: an owner who apologizes to the coffee table she stubs her toe on, and a dog allowed to sleep on the small of her back, rising and falling, until its hips lock. The joke lands in the first two sentences — the table always wins — the star rating and the closing "I stay" carry the Yelp shape without crowding the line, and the fresh observation avoids the stock kibble, walk-pun, and failed-hunter angles the field is flooded with.
